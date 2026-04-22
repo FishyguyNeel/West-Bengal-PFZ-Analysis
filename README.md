@@ -89,6 +89,4 @@ Leuven, Belgium
 ---
 
 ## License
-
-This repository is shared for academic and research purposes. Users are free
-to reuse and adapt the code with appropriate citation of the original source.
+This code is released under the MIT License.
